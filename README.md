@@ -15,6 +15,8 @@ This repository contains my SQL practice exercises and projects.
 - String Functions:
   - REPLACE ()
   - CONCAT()
+  - CAST(AS DATE)
+  - GROUP_CONCAT()
   - SUBSTR() , INSTR(),
   - REGEXP_SUBSTR() -- make program slower
   - LIKE
